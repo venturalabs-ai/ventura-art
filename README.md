@@ -27,7 +27,8 @@ ventura-art/
 │   ├── veo-31.md
 │   ├── seedance-20.md
 │   ├── kling-30.md
-│   └── comfyui-animatediff.md
+│   ├── comfyui-animatediff.md
+│   └── segundo-cerebro-golup.md
 └── conformidade/
     └── divulgacao-ia.md
 ```
